@@ -12,3 +12,7 @@ A lightweight **2048** puzzle game written in **C** with **GTK 3** and **Cairo.*
 
 ## AppImage version of 2048
 - **2048-x86_64.AppImage** **[Download](https://github.com/Uthopik/2048/releases/download/v1.0/2048-x86_64.AppImage)**
+
+<p align="center">
+  <img src="img/2048.png" alt="Captura centrada" width="300">
+</p>
